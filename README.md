@@ -1,6 +1,6 @@
 # Awesome Chinese Metaphysics [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of tools, libraries, and resources related to Chinese metaphysics systems — including 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), and the Chinese calendar (农历/节气).
+> A curated list of tools, libraries, and resources related to Chinese metaphysics systems — including 六爻 (Liu Yao) and the I Ching (易经), 紫微斗数 (Zi Wei Dou Shu), 八字 (BaZi), 铁板神数 (Tieban Shenshu), 奇门遁甲 (Qi Men Dun Jia), 大六壬 (Da Liu Ren), 风水 (Feng Shui), and the Chinese calendar (农历/节气).
 
 Read this in: [中文](README_CN.md)
 
@@ -9,6 +9,7 @@ Read this in: [中文](README_CN.md)
 - [六爻 / 易经 (Liu Yao / I Ching)](#六爻--易经-liu-yao--i-ching)
 - [紫微斗数 (Zi Wei Dou Shu)](#紫微斗数-zi-wei-dou-shu)
 - [八字 (BaZi)](#八字-bazi)
+- [铁板神数 (Tieban Shenshu)](#铁板神数-tieban-shenshu)
 - [奇门遁甲 (Qi Men Dun Jia)](#奇门遁甲-qi-men-dun-jia)
 - [大六壬 (Da Liu Ren)](#大六壬-da-liu-ren)
 - [风水 (Feng Shui)](#风水-feng-shui)
