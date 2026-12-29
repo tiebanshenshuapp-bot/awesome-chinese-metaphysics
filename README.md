@@ -49,6 +49,15 @@ BaZi (八字, "Eight Characters") is a Chinese astrological system that derives 
 - [mingli-lab](https://github.com/zhuyep/mingli-lab) - Local-first BaZi (八字) web app (天机簿) that compares charts across the 23:00/00:00 day boundary.
 - [mystilight-8char](https://github.com/mystilight/mystilight-8char) - Dependency-free JavaScript BaZi (八字) library with a full Shen Sha (神煞) system from Yuan Hai Zi Ping.
 
+## 铁板神数 (Tieban Shenshu)
+
+Tieban Shenshu (铁板神数 / 鐵版神數) assigns a numbered verdict (条文) to a refined birth moment.
+Where other systems describe tendencies, this one resolves to a single numbered text once the
+moment is fixed (考刻定分) — hence the name "iron plate": once cast, it does not move.
+
+- [tiebanshenshu](https://github.com/tiebanshenshuapp-bot/tiebanshenshu) - Four-language (zh-Hans / zh-HK / zh-TW / EN) open research knowledge base: terminology index, source criticism with per-item evidence citations, 65 pages of documentation, 8 zero-install browser teaching tools, and a four-pillar chart generator. Code MIT / docs CC BY 4.0.
+- [tiebanshenshu](https://github.com/xaminxan/tiebanshenshu) - Python implementation listing both the original and revised verdict texts side by side.
+- [TiebanshenshuOS](https://github.com/Nanphy/TiebanshenshuOS) - HTML-based innate-moment (先天考刻) deduction system.
 ## 奇门遁甲 (Qi Men Dun Jia)
 
 Qi Men Dun Jia (奇门遁甲) is an advanced Chinese metaphysical system used for divination, strategy, and date selection, based on a 9-palace grid (九宫) populated with stems, gates, stars, and deities.
